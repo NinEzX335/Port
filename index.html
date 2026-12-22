@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+	<title>Portfolio</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+	<style>
+		html {
+			scroll-behavior: smooth;
+		}
+		body {
+			background-color: #f4f9fd;
+			color: #2c3e50;
+			font-family: sans-serif;
+		}
+		.navbar-custom {
+			background-color: #ffffff;
+			border-bottom: 2px solid #d6ecfa;
+		}
+		.section-box {
+			padding-top: 70px;
+			padding-bottom: 50px;
+		}
+		.section-title {
+			font-weight: bold;
+			color: #1e3a5f;
+			border-left: 5px solid #38bdf8;
+			padding-left: 12px;
+			margin-bottom: 25px;
+		}
+		.hero-section {
+			background-color: #ffffff;
+			border-bottom: 2px solid #fce7f3;
+			padding-top: 90px;
+			padding-bottom: 80px;
+		}
+		.hero-badge {
+			display: inline-block;
+			background-color: #fce7f3;
+			color: #be185d;
+			padding: 5px 14px;
+			border-radius: 20px;
+			font-size: 14px;
+			margin-bottom: 15px;
+		}
+		.btn-sky {
+			background-color: #38bdf8;
+			color: #ffffff;
+			border: none;
+			padding: 10px 22px;
+			border-radius: 8px;
+			text-decoration: none;
+			display: inline-block;
+		}
+		.btn-sky:hover {
+			background-color: #0ea5e9;
+			color: #ffffff;
+		}
+		.card-custom {
+			background-color: #ffffff;
+			border: 1px solid #d6ecfa;
+			border-radius: 12px;
+			padding: 20px;
+			height: 100%;
+		}
+		.project-img {
+			border-radius: 8px;
+			height: 160px;
+			margin-bottom: 15px;
+			overflow: hidden;
+		}
+		.project-img img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+		}
+		.skill-tag {
+			display: inline-block;
+			background-color: #e0f2fe;
+			color: #0369a1;
+			padding: 6px 14px;
+			border-radius: 20px;
+			margin: 4px;
+			font-size: 14px;
+		}
+		.skill-tag-pink {
+			display: inline-block;
+			background-color: #fce7f3;
+			color: #9d174d;
+			padding: 6px 14px;
+			border-radius: 20px;
+			margin: 4px;
+			font-size: 14px;
+		}
+		.footer-box {
+			background-color: #ffffff;
+			border-top: 2px solid #d6ecfa;
+			padding: 20px 0;
+			margin-top: 40px;
+			color: #64748b;
+			font-size: 14px;
+		}
+		.profile-img {
+			width: 240px;
+			height: 240px;
+			object-fit: cover;
+			border-radius: 50%;
+			border: 4px solid #38bdf8;
+			box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+		}
+		.btn-switch {
+			background-color: #fce7f3;
+			color: #be185d;
+			border: 1px solid #f472b6;
+			border-radius: 20px;
+			padding: 5px 14px;
+			font-size: 14px;
+			text-decoration: none;
+			display: inline-block;
+			margin-left: 12px;
+		}
+		.btn-switch:hover {
+			background-color: #f472b6;
+			color: #ffffff;
+		}
+	</style>
+</head>
+<body>
+
+	<nav class="navbar navbar-expand-lg navbar-light navbar-custom sticky-top">
+		<div class="container">
+			<a class="navbar-brand fw-bold" href="#home">
+				นิธิกร สำราญจิตต์
+			</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#Menu" aria-controls="Menu" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="Menu">
+				<ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+					<li class="nav-item">
+						<a class="nav-link" href="#about">About</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#education">Education</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#projects">Projects</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#skills">Skills</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#contact">Contact</a>
+					</li>
+					<li class="nav-item d-flex align-items-center">
+						<a class="btn-switch" href="portfolio2.html">สลับ &rarr;</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+
+	<div id="home" class="hero-section">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-md-8">
+					<div class="hero-badge">IT Student</div>
+					<h1 class="display-5 fw-bold">นิธิกร สำราญจิตต์</h1>
+					<h4 class="text-secondary mb-3">นักศึกษาคณะบริหารธุรกิจ สาขาเทคโนโลยีสารสนเทศและธุรกิจดิจิทัล</h4>
+					<p class="mb-4">
+						กำลังศึกษาที่มหาวิทยาลัยเทคโนโลยีราชมงคลกรุงเทพ สนใจด้านการพัฒนาเว็บไซต์และการเขียนโปรแกรม
+					</p>
+					<a href="#projects" class="btn-sky me-2">ดูผลงาน</a>
+					<a href="https://github.com/NinEzX335" target="_blank" class="text-decoration-none me-3">GitHub</a>
+					<a href="#contact" class="text-decoration-none">Email</a>
+				</div>
+				<div class="col-md-4 mt-4 mt-md-0 text-center">
+					<img src="img/profile.jpg" class="profile-img" alt="Profile">
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div id="about" class="container section-box">
+		<h3 class="section-title">About Me</h3>
+		<div class="card-custom">
+			<div class="row">
+				<div class="col-md-12">
+					<p>
+						สวัสดีครับ ผม "ไนน์" นิธิกร สำราญจิตต์ ผมมีพื้นฐานด้านการดูแลระบบคอมพิวเตอร์ รวมถึงการตรวจสอบและแก้ไขปัญหาทั้งด้านซอฟต์แวร์และฮาร์ดแวร์ได้อย่างเป็นระบบ นอกจากนี้ยังสนใจด้านการเขียนโปรแกรมและการพัฒนาเว็บไซต์ จึงได้เริ่มลงมือสร้างเว็บไซต์ด้วยตัวเอง ตั้งแต่การวางโครงสร้าง ออกแบบหน้าตา ไปจนถึงการนำเว็บไซต์ขึ้นใช้งานจริง
+					</p>
+					<p class="mb-0">
+						ปัจจุบันนอกจากการเรียนแล้ว ผมยังร่วมดูแลและพัฒนาโปรเจกต์เกมออนไลน์กับเพื่อนในชื่อ <b>DnR-Roleplay</b> ซึ่งช่วยให้ผมได้ฝึกทั้งการแก้ปัญหาเฉพาะหน้า การทำงานร่วมกับผู้อื่น และการต่อยอดความรู้ด้านไอทีในสถานการณ์จริง ผมพร้อมเรียนรู้เทคโนโลยีใหม่ ๆ อยู่เสมอเพื่อพัฒนาตนเองสู่สายงานโปรแกรมเมอร์และนักพัฒนาเว็บในอนาคตครับ
+					</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div id="education" class="container section-box">
+		<h3 class="section-title">Education &amp; Experience</h3>
+		<div class="row">
+			<div class="col-md-6 mb-3">
+				<div class="card-custom">
+					<span class="badge bg-info text-dark mb-2">ปี พ.ศ. 2567 - ปัจจุบัน</span>
+					<h5>มหาวิทยาลัยเทคโนโลยีราชมงคลกรุงเทพ</h5>
+					<p class="text-secondary mb-1">คณะบริหารธุรกิจ สาขาเทคโนโลยีสารสนเทศและธุรกิจดิจิทัล</p>
+					<p class="mb-0">GPAX 3.69 สนใจในวิชา IT</p>
+				</div>
+			</div>
+			<div class="col-md-6 mb-3">
+				<div class="card-custom">
+					<span class="badge bg-info text-dark mb-2">ปี พ.ศ. 2568 - ปัจจุบัน</span>
+					<h5>ประสบการณ์โปรเจกต์บน GitHub</h5>
+					<p class="text-secondary mb-1">โปรเจกต์เว็บไซต์ต่าง ๆ เช่น เกมออนไลน์ และเว็บไซต์ข้อมูล</p>
+					<p class="mb-0">งานที่ทำ คือคนคิดค้น หาข้อมูล เริ่มออกแบบ จนไปถึงดูแลและอัปเดตเว็บไซต์อย่างต่อเนื่อง</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div id="projects" class="container section-box">
+		<h3 class="section-title">Projects</h3>
+		<div class="row">
+			<div class="col-md-4 mb-4">
+				<div class="card-custom">
+					<div class="project-img">
+						<img src="img/project.jpg" alt="Project 1">
+					</div>
+					<h5>STSR</h5>
+					<p class="text-secondary">เว็บไซต์ข้อมูลเกม Stella Sora ทำได้ทั้งดูข้อมูลเกม ดูสเตตัสตัวละคร ไปจนถึงคำนวณดาเมจจาก Build ของเราเอง</p>
+					<div class="mb-3">
+						<span class="skill-tag">HTML</span>
+						<span class="skill-tag">CSS</span>
+						<span class="skill-tag-pink">JavaScript</span>
+					</div>
+					<a href="https://ninezx335.github.io/STSR/" target="_blank" class="text-decoration-none">ดูโปรเจกต์ &rarr;</a>
+				</div>
+			</div>
+			<div class="col-md-4 mb-4">
+				<div class="card-custom">
+					<div class="project-img">
+						<img src="img/project2.jpg" alt="Project 2">
+					</div>
+					<h5>DnR-Roleplay</h5>
+					<p class="text-secondary">เกม Roleplay สวมบทบาทออนไลน์ รูปแบบ Turn-Based โดยเราจะได้เป็นกลุ่มนักผจญภัยเพื่อออกเดินทางไปปราบบอส</p>
+					<div class="mb-3">
+						<span class="skill-tag">HTML</span>
+						<span class="skill-tag">CSS</span>
+						<span class="skill-tag-pink">JavaScript</span>
+					</div>
+					<a href="https://dnr-roleplay.vercel.app/" target="_blank" class="text-decoration-none">ดูโปรเจกต์ &rarr;</a>
+				</div>
+			</div>
+			<div class="col-md-4 mb-4">
+				<div class="card-custom">
+					<div class="project-img">
+						<img src="img/project3.jpg" alt="Project 3">
+					</div>
+					<h5>UX/UI แอปส่งอาหาร</h5>
+					<p class="text-secondary">ตัวเทส UX/UI สำหรับแอปส่งอาหาร มีตั้งแต่หน้าล็อกอินไปจนถึงหน้าสั่งอาหารเลย</p>
+					<div class="mb-3">
+						<span class="skill-tag">Figma</span>
+					</div>
+					<a href="https://www.figma.com/proto/y6bIj2D6YPAGCo9jT8CLxx/Prototype-1?node-id=1-10&p=f&t=DrrV4hHDXkrRQe14-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A10&show-proto-sidebar=1" target="_blank" class="text-decoration-none">ดูโปรเจกต์ &rarr;</a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div id="skills" class="container section-box">
+		<h3 class="section-title">Skills</h3>
+		<div class="card-custom">
+			<div class="row">
+				<div class="col-md-4 mb-3">
+					<h6>Web &amp; Frontend</h6>
+					<span class="skill-tag">HTML</span>
+					<span class="skill-tag">CSS</span>
+					<span class="skill-tag">Bootstrap 5</span>
+				</div>
+				<div class="col-md-4 mb-3">
+					<h6>Programming &amp; Database</h6>
+					<span class="skill-tag-pink">PHP</span>
+					<span class="skill-tag-pink">Python</span>
+					<span class="skill-tag-pink">SQL</span>
+				</div>
+				<div class="col-md-4 mb-3">
+					<h6>Tools &amp; Design</h6>
+					<span class="skill-tag">Figma</span>
+					<span class="skill-tag">GitHub</span>
+					<span class="skill-tag-pink">XAMPP</span>
+					<span class="skill-tag-pink">Vercel</span>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div id="contact" class="container section-box">
+		<h3 class="section-title">Contact</h3>
+		<div class="card-custom">
+			<table class="table table-bordered table-hover mb-0">
+				<tbody>
+					<tr>
+						<th width="25%">Email</th>
+						<td>675051000536@mail.rmutk.ac.th</td>
+					</tr>
+					<tr>
+						<th>GitHub</th>
+						<td><a href="https://github.com/NinEzX335" target="_blank">https://github.com/NinEzX335</a></td>
+					</tr>
+					<tr>
+						<th>Line</th>
+						<td>Ninezx99</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+	</div>
+
+	<div class="footer-box text-center">
+		<div class="container">
+			&copy; 2026 Nithikorn Samranchit
+		</div>
+	</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
